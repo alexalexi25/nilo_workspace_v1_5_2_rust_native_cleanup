@@ -1,0 +1,230 @@
+{
+  "version": "1.5.1",
+  "include_missing": [],
+  "active_rs_files": 72,
+  "large_files_over_700_lines": [
+    {
+      "file": "crates/nilo-runtime/src/engine_core.rs",
+      "lines": 2654
+    },
+    {
+      "file": "crates/nilo-runtime/src/engine_modules.rs",
+      "lines": 2139
+    },
+    {
+      "file": "crates/nilo-runtime/src/modules/runtime/nilo_app_manager_v1module45_parts/dashboard.rs",
+      "lines": 982
+    },
+    {
+      "file": "crates/nilo-learning/src/modules/nilo_v1_self_reasoning_learning_core.rs",
+      "lines": 977
+    },
+    {
+      "file": "crates/nilo-memory/src/modules/nilo_v1_tensor_wave_iterative_consensus_core.rs",
+      "lines": 913
+    },
+    {
+      "file": "crates/nilo-runtime/src/modules/runtime/nilo_executable_v9.rs",
+      "lines": 813
+    },
+    {
+      "file": "crates/nilo-ollama/src/modules/nilo_v1module64_infinite_autonomous_teacher_transfer.rs",
+      "lines": 783
+    },
+    {
+      "file": "crates/nilo-memory/src/modules/nilo_wave_brain_production_v1module21.rs",
+      "lines": 755
+    },
+    {
+      "file": "crates/nilo-runtime/src/modules/runtime/nilo_restored_comment_runtime_v1module30.rs",
+      "lines": 737
+    }
+  ],
+  "counts": {
+    "fn command_exists": {
+      "count": 14,
+      "files": [
+        "crates/nilo-models/src/modules/nilo_v1module32_gpu_transformer_production.rs",
+        "crates/nilo-ollama/src/modules/nilo_v1module49_autonomous_multibrain_os.rs",
+        "crates/nilo-ollama/src/modules/nilo_v1module64_infinite_autonomous_teacher_transfer.rs",
+        "crates/nilo-runtime/src/engine_modules.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module36_production_core_1_to_3.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_archive_runtime_v1module12.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_executable_v9.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_archive_runtime_v8.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_production_activation_v3.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_app_manager_v1module45_parts/installer.rs",
+        "crates/nilo-memory/src/modules/nilo_v1module75_wave_transformer_multimodal_io.rs",
+        "crates/nilo-memory/src/modules/nilo_wave_brain_production_v1module21.rs",
+        "crates/nilo-memory/src/modules/nilo_v1_tensor_wave_iterative_consensus_core.rs",
+        "crates/nilo-core/src/lib.rs"
+      ]
+    },
+    "fn env_bool": {
+      "count": 24,
+      "files": [
+        "crates/nilo-learning/src/modules/nilo_v1module67_sleep_meditation_lab_sandbox.rs",
+        "crates/nilo-learning/src/modules/nilo_v1_self_reasoning_learning_core.rs",
+        "crates/nilo-models/src/modules/nilo_v1_lora_runtime_ops.rs",
+        "crates/nilo-models/src/modules/nilo_v1module91_lora_finetune_gradient_core.rs",
+        "crates/nilo-ollama/src/modules/nilo_v1module64_infinite_autonomous_teacher_transfer.rs",
+        "crates/nilo-dashboard/src/modules/nilo_v1_live_runtime_dashboard.rs",
+        "crates/nilo-runtime/src/engine_modules.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module53_hich_fusion_layer.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module48_full_hardware_archive_ingestion.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module35_production_7_to_10.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module31_production_reality.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_restored_comment_runtime_v1module30.rs",
+        "crates/nilo-memory/src/modules/nilo_v1module75_wave_transformer_multimodal_io.rs",
+        "crates/nilo-memory/src/modules/nilo_autonomous_wave_research_v1module28.rs",
+        "crates/nilo-memory/src/modules/nilo_autonomous_wave_research_v1module26.rs",
+        "crates/nilo-memory/src/modules/nilo_v1_resonance_memory_db.rs",
+        "crates/nilo-memory/src/modules/nilo_frequency_wave_brain_core.rs",
+        "crates/nilo-memory/src/modules/nilo_v1_tensor_wave_iterative_consensus_core.rs",
+        "crates/nilo-core/src/lib.rs"
+      ]
+    },
+    "fn env_usize": {
+      "count": 18,
+      "files": [
+        "crates/nilo-learning/src/modules/nilo_v1module67_sleep_meditation_lab_sandbox.rs",
+        "crates/nilo-learning/src/modules/nilo_v1_self_reasoning_learning_core.rs",
+        "crates/nilo-models/src/modules/nilo_v1module91_lora_finetune_gradient_core.rs",
+        "crates/nilo-ollama/src/modules/nilo_v1module64_infinite_autonomous_teacher_transfer.rs",
+        "crates/nilo-runtime/src/engine_modules.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module37_production_parts_4_5.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module35_production_7_to_10.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module31_production_reality.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_restored_comment_runtime_v1module30.rs",
+        "crates/nilo-memory/src/modules/nilo_v1module75_wave_transformer_multimodal_io.rs",
+        "crates/nilo-memory/src/modules/nilo_autonomous_wave_research_v1module26.rs",
+        "crates/nilo-memory/src/modules/nilo_v1_resonance_memory_db.rs",
+        "crates/nilo-memory/src/modules/nilo_frequency_wave_brain_core.rs",
+        "crates/nilo-memory/src/modules/nilo_v1_tensor_wave_iterative_consensus_core.rs",
+        "crates/nilo-memory/src/modules/nilo_v1_wave_cognitive_core.rs",
+        "crates/nilo-core/src/lib.rs"
+      ]
+    },
+    "fn env_bool_any": {
+      "count": 6,
+      "files": [
+        "crates/nilo-learning/src/modules/nilo_v1_self_reasoning_learning_core.rs",
+        "crates/nilo-models/src/modules/nilo_v1_lora_runtime_ops.rs",
+        "crates/nilo-models/src/modules/nilo_v1module91_lora_finetune_gradient_core.rs",
+        "crates/nilo-memory/src/modules/nilo_frequency_wave_brain_core.rs",
+        "crates/nilo-memory/src/modules/nilo_v1_tensor_wave_iterative_consensus_core.rs",
+        "crates/nilo-core/src/lib.rs"
+      ]
+    },
+    "fn env_usize_any": {
+      "count": 4,
+      "files": [
+        "crates/nilo-learning/src/modules/nilo_v1_self_reasoning_learning_core.rs",
+        "crates/nilo-memory/src/modules/nilo_frequency_wave_brain_core.rs",
+        "crates/nilo-memory/src/modules/nilo_v1_tensor_wave_iterative_consensus_core.rs",
+        "crates/nilo-core/src/lib.rs"
+      ]
+    },
+    "v1module": {
+      "count": 412,
+      "files": [
+        "crates/nilo-learning/src/modules/nilo_v1module67_sleep_meditation_lab_sandbox.rs",
+        "crates/nilo-models/src/modules/nilo_v1_lora_runtime_ops.rs",
+        "crates/nilo-models/src/modules/nilo_v1module91_lora_finetune_gradient_core.rs",
+        "crates/nilo-models/src/modules/nilo_v1module32_gpu_transformer_production.rs",
+        "crates/nilo-models/src/modules/nilo_native_vision_v1module14.rs",
+        "crates/nilo-models/src/modules/nilo_native_gptoss_v1module13.rs",
+        "crates/nilo-ollama/src/modules/nilo_v1module49_autonomous_multibrain_os.rs",
+        "crates/nilo-ollama/src/modules/nilo_v1module64_infinite_autonomous_teacher_transfer.rs",
+        "crates/nilo-dashboard/src/modules/nilo_v1_live_runtime_dashboard.rs",
+        "crates/nilo-runtime/src/engine_core.rs",
+        "crates/nilo-runtime/src/engine_modules.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module56_longrun_multimodal_io.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module34_distributed_multimodal_real.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module54_completion_finalizer.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module53_hich_fusion_layer.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module48_full_hardware_archive_ingestion.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_hardware_brain_lifecycle_v1module46.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_app_manager_v1module45.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module43_gap_completed_integrator.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module41_production_final_gate.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module39_production_all_1_to_10.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module37_production_parts_4_5.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module36_production_core_1_to_3.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module35_production_7_to_10.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module33_real_runtime_parts.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module31_production_reality.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_restored_comment_runtime_v1module30.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module18_full_production.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module17_production_ops.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_production_v1module16.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_native_ops_v1module15.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_archive_runtime_v1module12.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_executable_v9.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_app_manager_v1module45_parts/installer.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_app_manager_v1module45_parts/dashboard.rs",
+        "crates/nilo-memory/src/modules/nilo_v1module85_tensor_wave_activation_layer.rs",
+        "crates/nilo-memory/src/modules/nilo_v1module75_wave_transformer_multimodal_io.rs",
+        "crates/nilo-memory/src/modules/nilo_v1module61_native_flux_visual_wave.rs",
+        "crates/nilo-memory/src/modules/nilo_autonomous_wave_research_v1module28.rs",
+        "crates/nilo-memory/src/modules/nilo_autonomous_wave_research_v1module27.rs",
+        "crates/nilo-memory/src/modules/nilo_autonomous_wave_research_v1module26.rs",
+        "crates/nilo-memory/src/modules/nilo_autonomous_wave_research_v1module25.rs",
+        "crates/nilo-memory/src/modules/nilo_wave_brain_production_v1module21.rs",
+        "crates/nilo-memory/src/modules/nilo_v1_tensor_wave_iterative_consensus_core.rs"
+      ]
+    },
+    "Module91": {
+      "count": 14,
+      "files": [
+        "crates/nilo-models/src/modules/nilo_v1module91_lora_finetune_gradient_core.rs"
+      ]
+    },
+    "Module92": {
+      "count": 20,
+      "files": [
+        "crates/nilo-models/src/modules/nilo_v1_lora_runtime_ops.rs"
+      ]
+    },
+    "python3": {
+      "count": 96,
+      "files": [
+        "crates/nilo-learning/src/modules/nilo_v1module67_sleep_meditation_lab_sandbox.rs",
+        "crates/nilo-models/src/modules/nilo_v1_lora_runtime_ops.rs",
+        "crates/nilo-models/src/modules/nilo_v1module91_lora_finetune_gradient_core.rs",
+        "crates/nilo-models/src/modules/nilo_v1module32_gpu_transformer_production.rs",
+        "crates/nilo-ollama/src/modules/nilo_v1module64_infinite_autonomous_teacher_transfer.rs",
+        "crates/nilo-runtime/src/engine_core.rs",
+        "crates/nilo-runtime/src/engine_modules.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module48_full_hardware_archive_ingestion.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module43_gap_completed_integrator.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module41_production_final_gate.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module36_production_core_1_to_3.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module31_production_reality.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module18_full_production.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_v1module17_production_ops.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_production_v1module16.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_native_ops_v1module15.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_archive_runtime_v1module12.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_executable_v9.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_archive_runtime_v8.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_archive_runtime_v5.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_archive_completion_v4.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_app_manager_v1module45_parts/installer.rs",
+        "crates/nilo-runtime/src/modules/runtime/nilo_app_manager_v1module45_parts/dashboard.rs"
+      ]
+    },
+    "panic!": {
+      "count": 0,
+      "files": []
+    },
+    "unimplemented!": {
+      "count": 0,
+      "files": []
+    },
+    "todo!": {
+      "count": 0,
+      "files": []
+    }
+  }
+}

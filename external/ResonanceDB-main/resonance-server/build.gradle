@@ -1,0 +1,91 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'base'
+}
+
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(22) }
+}
+
+dependencies {
+    implementation project(':resonance-core')
+    implementation project(':resonance-rest')
+}
+
+application {
+    mainClass = 'ai.evacortex.resonancedb.server.ResonanceDBServer'
+    applicationDefaultJvmArgs = [
+            '--enable-preview',
+            '--enable-native-access=ALL-UNNAMED',
+            '-Dfile.encoding=UTF-8'
+    ]
+}
+
+distributions {
+    main {
+        distributionBaseName = "resonance-server"
+    }
+}
+
+tasks.named("distZip") {
+    archiveVersion = project.version.toString()
+}
+
+tasks.named("distTar") {
+    archiveVersion = project.version.toString()
+}
+
+
+/**
+ * Generates a simple VERSION file that is embedded into the assembled server bundle.
+ * Source of truth is Gradle's project.version (set in root build, or via -PreleaseVersion=...).
+ */
+tasks.register("writeVersionFile") {
+    group = "distribution"
+    description = "Generate VERSION file from project.version"
+
+    def outDir = layout.buildDirectory.dir("generated/version")
+    outputs.dir(outDir)
+
+    doLast {
+        def f = outDir.get().file("VERSION").asFile
+        f.parentFile.mkdirs()
+        f.text = "${project.version}\n"
+    }
+}
+
+tasks.register("assembleServer", Sync) {
+    group = "distribution"
+    description = "Assemble ResonanceDB Server bundle (server + cli + legal files)."
+
+    dependsOn ":generateThirdPartyNotices"
+    dependsOn ":resonance-server:installDist"
+    dependsOn ":resonance-cli:installDist"
+    dependsOn "writeVersionFile"
+
+    into(layout.buildDirectory.dir("server"))
+
+    from(project(":resonance-server").layout.buildDirectory.dir("install/resonance-server")) {
+        into "server"
+    }
+
+    from(project(":resonance-cli").layout.buildDirectory.dir("install/resonance-cli")) {
+        into "cli"
+    }
+
+    // Embed version marker into the runtime bundle (server/ VERSION).
+    from(layout.buildDirectory.dir("generated/version")) {
+        into "server"
+    }
+
+    from(rootProject.file("LICENSE")) { into "licenses" }
+    from(rootProject.file("TRAINING_NOTICE.md")) { into "licenses" }
+    from(rootProject.file("THIRD_PARTY_NOTICES.md")) { into "licenses" }
+
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+
+tasks.named("build") {
+    dependsOn("assembleServer")
+}

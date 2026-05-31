@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "rust_files_active": 67,
+    "include_missing": 0,
+    "command_exists_defs": 14,
+    "env_bool_defs": 14,
+    "env_usize_defs": 13,
+    "module_mentions_active": 410,
+    "nilo-rust-native_mentions_active": 96
+  },
+  "hard_markers": {
+    "panic!": 0,
+    "unimplemented!": 0,
+    "todo!": 0
+  },
+  "missing_include_targets": []
+}

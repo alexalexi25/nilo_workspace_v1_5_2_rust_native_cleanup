@@ -1,0 +1,11 @@
+{
+  "version": "1.5.2",
+  "active_python_refs": 0,
+  "active_old_name_refs": 0,
+  "active_rust_panic_todo_refs": 0,
+  "command_exists_defs_in_active_rust": 14,
+  "env_bool_defs_in_active_rust": 14,
+  "env_usize_defs_in_active_rust": 12,
+  "include_refs_in_active_rust": 62,
+  "notes": "Cargo is not installed in this environment; run cargo check --workspace on server."
+}

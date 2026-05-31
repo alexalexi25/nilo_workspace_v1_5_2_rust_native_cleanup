@@ -1,0 +1,7 @@
+{
+  "main_lines": 26657,
+  "has_resonance_memory_db": true,
+  "has_self_reasoning_learning": true,
+  "has_ollama": true,
+  "has_async_main": true
+}

@@ -1,0 +1,7 @@
+{
+  "tokio_main_in_runtime": false,
+  "run_exists": true,
+  "memory_crate_exists": true,
+  "external_resonance_exists": true,
+  "module_file_count": 58
+}

@@ -1,0 +1,161 @@
+{
+  "Cognitive_Resonance_as_a_Field-Based_Semantic_Substrate.md": [
+    {
+      "version": "1.0.0",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-03T17:52:41Z",
+      "sha256": "be88d1078496e40f130781f0ee4cc63a60234363b6490eb22c7ad3dfb305ee51"
+    },
+    {
+      "version": "1.0.1",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-04T21:23:41Z",
+      "sha256": "c0eea45ceffe82b147005c8a6baa7ceaa2fc8f68e960c8d47484113297c904a5"
+    },
+    {
+      "version": "1.0.2",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-08T19:30:37Z",
+      "sha256": "97e667f6b312de4729d4c2006cff45f15b440a09c956bf181404679295270566"
+    }
+  ,
+    {
+      "version": "1.0.3",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-08T19:53:33Z",
+      "sha256": "b0db98b0a5cbd9e0dee6d450ac24d27f3540943e79e1a52f4a5ca1600512810d"
+    },
+    {
+      "version": "1.0.4",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2026-01-11T21:11:13Z",
+      "sha256": "f895d98777606351aef79d99efe6c25c2ffc83b13a06886912c2f7d86d0084dd"
+    },
+    {
+      "version": "1.0.5",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2026-01-29T19:39:30Z",
+      "sha256": "ee4cdc4f785579f82674c5fde6ee53075042f2b998998ff17acc988fe9f2b81f"
+    }
+  ],
+  "ResonanceDB_Implementation_and_Scaling.md": [
+    {
+      "version": "1.0.0",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-03T17:52:41Z",
+      "sha256": "95dbb1b97021f0494da9bf1031bb1063cce231051f6a91f48a537c2758d1b0f1"
+    },
+    {
+      "version": "1.0.1",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-04T21:23:41Z",
+      "sha256": "f1b0031400791f3e7bc0fd79e7a81a2ff75ff341e7290db5a778b96a8690a25b"
+    },
+    {
+      "version": "1.0.2",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-04T09:33:20Z",
+      "sha256": "29b8a93806edd6f9139abfd55f6a05b601228eb6002d4fde03b897c0642b0c6b"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-08T18:38:53Z",
+      "sha256": "3a369d7942d66e9443547fa4ef8faa1ff1f025278072b4baa71df39c0737f89d"
+    },
+    {
+      "version": "1.0.4",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-08T19:30:37Z",
+      "sha256": "782f7454bdd73d9e146232c205e8cb80c782c24472192125ff3d38c7ecf85c71"
+    },
+    {
+      "version": "1.0.5",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-08T19:53:33Z",
+      "sha256": "ffe602789317507125e4fb568b91ee58eb280f5bcb37a137b10db994cc3549d1"
+    },
+    {
+      "version": "1.0.6",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-10T17:33:28Z",
+      "sha256": "19e2245cecf19ea18b1a5b2d4f9cbba3e60041c60deecd2b02cc8f9a8601a7d1"
+    },
+    {
+      "version": "1.0.7",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2026-01-11T21:11:13Z",
+      "sha256": "6b221b8db7b570439278ac0f9719fcd8ea6e16ea500388da42d10b51665bb07e"
+    },
+    {
+      "version": "1.0.8",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2026-01-12T13:52:13Z",
+      "sha256": "b0f9e0ad777240c8d2414b498efb27151301524d2f7a731b6a80697ab6a73cee"
+    },
+    {
+      "version": "1.0.9",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2026-01-29T19:39:30Z",
+      "sha256": "eeba53d2f0b4ba65f814b1e17e44883b2a1eef3c9a15d9e37005399b89039d6d"
+    }
+  ],
+  "Applications-of-ResonanceDB-in-AGI-Memory-and-Affective-Modeling.md": [
+    {
+      "version": "1.0.0",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-03T17:52:41Z",
+      "sha256": "ac2755e4761de8312f39de76067107da7ab6d2d7ab2e44fae79abfba8da92dcd"
+    },
+    {
+      "version": "1.0.1",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-08T19:30:37Z",
+      "sha256": "c3da1f0b50eea1fcebf7feba69d8d87064f149a02e3367d5e8c3bd5d8fe32d79"
+    },
+    {
+      "version": "1.0.2",
+      "created": "2025-06-03T17:52:41Z",
+      "updated": "2025-06-08T19:53:33Z",
+      "sha256": "791871a6d17f5d298d58515f671a877b0990b2baaf3ed4daebdddf77ab0fa60a"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2025-08-19T06:45:22Z",
+      "updated": "2026-01-29T19:39:30Z",
+      "sha256": "087f10d8d5464b98e945a548866f9194ace0d20837cd046e9ecb04eda529fa73"
+    }
+  ],
+  "Wave_Based_Semantic_Memory.pdf": [
+    {
+      "version": "1.0.0",
+      "created": "2025-08-19T06:45:22Z",
+      "updated": "2025-08-19T06:45:22Z",
+      "sha256": "5a8b508fdc1ef8febdc9bea2f7a30cc0c57d29b3637a88506ace5d8ee1519dad"
+    },
+    {
+      "version": "1.0.1",
+      "created": "2025-08-19T06:45:22Z",
+      "updated": "2025-08-19T13:20:16Z",
+      "sha256": "1f962ac6e60a9f786b36cde3c351c16bd237a4973449bf9591aa91aad92b6f10"
+    },
+    {
+      "version": "1.0.2",
+      "created": "2025-08-19T06:45:22Z",
+      "updated": "2025-08-19T14:49:18Z",
+      "sha256": "153696fea4195c53c953b8af9d9a9223dc5a5c5c869c6216d7f6048fc58be2ee"
+    },
+    {
+      "version": "1.0.3",
+      "created": "2025-08-19T06:45:22Z",
+      "updated": "2025-08-19T19:02:10Z",
+      "sha256": "ca90ef676975d97ae589cc6f024c47d208f7addefae8dcb8972d21c45756b679"
+    },
+    {
+      "version": "1.0.4",
+      "created": "2025-08-19T06:45:22Z",
+      "updated": "2025-08-20T20:59:11Z",
+      "sha256": "9419123da2f644bab7aaceb45debf5efb6d56dd20990b6e2af2ddc2d67d2a2e0"
+    }
+  ]
+}

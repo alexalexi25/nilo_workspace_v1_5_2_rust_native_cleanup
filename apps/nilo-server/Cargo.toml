@@ -1,0 +1,19 @@
+[package]
+name = "nilo-server"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "nilo_system"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+tokio.workspace = true
+nilo-runtime = { path = "../../crates/nilo-runtime" }
+
+[features]
+default = []
+cuda = ["nilo-runtime/cuda"]
+metal = ["nilo-runtime/metal"]

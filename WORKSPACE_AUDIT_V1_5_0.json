@@ -1,0 +1,39 @@
+{
+  "version": "1.5.0",
+  "cargo_available": false,
+  "structural_validate": "passed_without_cargo",
+  "missing_include_paths": 0,
+  "active_rust_counts": {
+    "fn command_exists": 14,
+    "fn env_bool": 21,
+    "fn env_usize": 17,
+    "v1module": 412,
+    "python3": 96,
+    "Module91": 14,
+    "Module92": 20,
+    "panic!": 0,
+    "unimplemented!": 0,
+    "todo!": 0,
+    "include!": 60
+  },
+  "line_counts": {
+    "apps/nilo-server/src/main.rs": 7,
+    "crates/nilo-runtime/src/lib.rs": 12,
+    "crates/nilo-runtime/src/engine.rs": 4828,
+    "crates/nilo-runtime/src/modules/runtime/nilo_app_manager_v1module45.rs": 6,
+    "crates/nilo-runtime/src/modules/runtime/nilo_app_manager_v1module45_parts/installer.rs": 229,
+    "crates/nilo-runtime/src/modules/runtime/nilo_app_manager_v1module45_parts/dashboard.rs": 981
+  },
+  "remaining_intentional_compatibility": {
+    "v1module_names": "kept as compatibility names for old runtime entry points; safe rename requires cargo check on server",
+    "python3": "kept only for optional embedded tools and adapter scripts, not core memory/reasoning/dashboard path",
+    "local_helper_wrappers": "kept where module-local helpers have slightly different signatures/behavior; nilo-core is the canonical helper source"
+  },
+  "fixed_in_1_5_0": [
+    "nilo-runtime lib.rs reduced to boundary module",
+    "runtime body moved to engine.rs",
+    "app manager split into installer.rs and dashboard.rs parts",
+    "old reports moved to docs/history",
+    "validate script optimized and include path audit passes"
+  ]
+}
